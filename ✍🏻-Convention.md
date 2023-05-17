@@ -1,28 +1,28 @@
 <h2>목차</h2>
 
+- [Commit Convention](#commit-convention)
+
 - [Content Convention](#content-convention)
 
 - [Issue Comment Convention](#issue-comment-convention)
 
 <br>
 
+# Commit Convention
+add/fix : 해당주-대분류-[주제]<br>
+`ex) fix : 2주차-Algorithm-[Bubble Sort]`
+
+<br>
+
 # Content Convention
 
-**주제**
-- `# 1개`
-<br>
-
-**목차(대분류)**
-- `# 2개`
-- 번호 라벨링
-<br>
-
-**목차별 줄바꿈**
-- `<br> 2개`
-<br>
-
-**소분류**
-- `# 3개`
+| 상황 | 태그 | 개수 | 기타 |
+|:---|:---:|:---:|:---:|
+| 주제 | `#` | 1개 | |
+| 목차 및 대분류 | `#` | 2개 | 번호 라벨링 |
+| 소분류 | `#` | 3개 | |
+| 대분류별 줄바꿈 | `<br>` | 2개 | |
+| 소분류별 줄바꿈 | `<br>` | 1개 | |
 <br>
 
 **내용**
