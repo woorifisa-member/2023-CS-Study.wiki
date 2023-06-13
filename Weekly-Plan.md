@@ -7,5 +7,6 @@
 ## 6월
 - [5주차](https://github.com/woorifisa-member/2023-CS-Study/issues/7#issue-1730516168)
 - [6주차](https://github.com/woorifisa-member/2023-CS-Study/issues/8#issue-1743365052)
+- [7주차](https://github.com/woorifisa-member/2023-CS-Study/issues/9#issue-1752655185)
 
 ## 7월
