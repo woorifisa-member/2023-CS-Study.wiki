@@ -32,6 +32,8 @@ add/fix : 해당주-대분류-[주제]<br>
 - 이미지
     - 각 대분류별 img 폴더 생성
     - 이미지 명명 규칙 : 주제_순번.확장자
+- 참조문헌
+    - '[참고문헌 내용] (url)' 형식으로 달기
 ```
 <div align='center'>   
     <img src="img/osi7_layer_2.png" width="750px">
